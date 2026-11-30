@@ -8,6 +8,7 @@ const p = site.professional;
 <LegalLayout
   title="Política de privacidad"
   description="Cómo Sanar y Criar trata tus datos personales, con especial cuidado de los datos de salud, y qué cookies usa."
+  updated="30 de noviembre de 2026"
 >
   <p>
     Tu confianza es parte del acompañamiento. Esta política explica qué datos tratamos en el sitio <strong>{site.domain}</strong> y
@@ -16,8 +17,8 @@ const p = site.professional;
 
   <h2>1. Responsable</h2>
   <p>
-    {p.name}, {p.title.toLowerCase()} ({p.license}), {p.city}, {p.region}, {p.country}. Contacto para temas de privacidad: [completar
-    correo de contacto] o WhatsApp {site.contact.whatsappNumber}.
+    {p.name}, {p.title.toLowerCase()} ({p.license}), {p.city}, {p.region}, {p.country}. Contacto para temas de privacidad: WhatsApp{' '}
+    {site.contact.whatsappNumber}.
   </p>
 
   <h2>2. Qué datos tratamos</h2>
@@ -34,6 +35,10 @@ const p = site.professional;
     </li>
     <li>Fuera del boletín, el sitio no tiene cuentas ni te pide datos personales para navegar.</li>
     <li>
+      <strong>Medición:</strong> usamos Google Tag Manager para saber qué páginas se visitan y cuántas personas completan su registro.
+      Lo explicamos en la sección 6.
+    </li>
+    <li>
       <strong>Test de crianza:</strong> tus respuestas no se guardan ni se envían a ningún servidor. Para ver tu resultado creas tu
       cuenta gratis en la plataforma de cursos, y a la plataforma solo llega cuál de los tres caminos te salió (empezar por ti,
       límites o un acompañamiento más cercano), para mostrártelo. Ese camino va también en el enlace del correo para activar tu
@@ -49,7 +54,7 @@ const p = site.professional;
     </li>
     <li>
       <strong>Registros técnicos:</strong> el servicio de alojamiento puede registrar datos técnicos básicos (como la dirección IP)
-      por seguridad. [Completar proveedor de alojamiento.]
+      por seguridad. El sitio y la plataforma se alojan en Railway.
     </li>
   </ul>
 
@@ -59,7 +64,8 @@ const p = site.professional;
     <li>Tus compras: producto, monto, fecha, estado del pago e identificadores de la transacción.</li>
     <li>Tu progreso: lecciones vistas y el punto donde te quedaste en cada video o ebook, para que puedas retomarlo.</li>
     <li>
-      Pagos con Pago Móvil: guardamos el código de tu pedido, el monto y la referencia bancaria del pago, y vemos el comprobante que
+      Pagos: guardamos el código de tu pedido, el monto y la referencia del pago. Si pagas con Pago Móvil automático, el pago se hace
+      en la página de Skylink Pay, que nos confirma el monto, el banco y la referencia. Con los demás métodos vemos el comprobante que
       nos envías por WhatsApp, solo para confirmar tu compra. No recibimos ni guardamos datos de tarjetas.
     </li>
   </ul>
@@ -72,10 +78,10 @@ const p = site.professional;
     <li>
       El test incluye preguntas sobre tu hijo (por ejemplo, si crees que podría necesitar una evaluación). Tus respuestas no salen de
       tu navegador: a la plataforma solo llega el camino que te salió, para mostrártelo. No pedimos datos de salud en la plataforma de
-      cursos.
+      cursos. No enviamos tus respuestas ni tu resultado a Google, a Meta ni a ninguna herramienta de medición o publicidad.
     </li>
     <li>
-      Por WhatsApp solo coordinamos citas y recibimos los comprobantes de Pago Móvil. Te pedimos no enviar por ese medio detalles
+      Por WhatsApp solo coordinamos citas y recibimos los comprobantes de pago. Te pedimos no enviar por ese medio detalles
       clínicos; los conversamos en consulta.
     </li>
     <li>
@@ -83,8 +89,7 @@ const p = site.professional;
       con terceros sin tu consentimiento, salvo obligación legal o riesgo grave para ti o para otra persona.
     </li>
     <li>
-      Las notas de consulta se guardan con medidas de seguridad adecuadas y separadas de la plataforma de cursos. [Completar dónde y
-      por cuánto tiempo se conservan.]
+      Las notas de consulta se guardan con medidas de seguridad adecuadas y separadas de la plataforma de cursos.
     </li>
     <li>
       En el trabajo con niños y adolescentes, el consentimiento lo otorgan sus representantes, y se respeta la confidencialidad del
@@ -98,41 +103,64 @@ const p = site.professional;
     <li>Procesar tus pagos y enviarte confirmaciones y avisos sobre tus compras.</li>
     <li>Responder tus mensajes y coordinar consultas o talleres.</li>
     <li>Enviarte el boletín, solo si te suscribiste. Puedes darte de baja cuando quieras.</li>
+    <li>
+      Medir cómo se usan el sitio y las páginas públicas de la plataforma, y cuántos registros y visitas llegan desde nuestros propios
+      anuncios, para mejorarlos.
+    </li>
     <li>Cumplir obligaciones legales y prevenir fraudes o usos indebidos.</li>
   </ul>
-  <p>No vendemos tus datos ni los usamos para publicidad de terceros.</p>
+  <p>No vendemos tus datos ni los usamos para promocionar productos de terceros.</p>
 
   <h2>5. Con quién los compartimos</h2>
   <p>
-    Solo con proveedores necesarios para prestar el servicio, que actúan bajo sus propias obligaciones de confidencialidad:
-    alojamiento de la plataforma y del sitio, y envío de correos y del boletín (Resend). [Completar nombres de
-    los proveedores.] Algunos pueden estar fuera de Venezuela.
+    Solo con los proveedores que necesitamos, que tienen sus propias políticas y obligaciones de confidencialidad: alojamiento de la
+    plataforma y del sitio (Railway), envío de correos y del boletín (Resend), pago en línea (Skylink Pay o el método que elijas) y
+    medición del sitio y de nuestros anuncios (Google y, en las páginas públicas de la plataforma, Meta). A las herramientas de medición
+    no les enviamos tu nombre, tu correo ni tu contraseña. Algunos de estos proveedores están fuera de Venezuela.
   </p>
 
   <h2>6. Cookies y almacenamiento local</h2>
   <ul>
     <li>
-      <strong>Este sitio no usa cookies de publicidad ni de analítica.</strong> Solo usa el almacenamiento local de tu navegador para
-      recordar si ya te suscribiste al boletín o cerraste la ventana de bienvenida (así no te la volvemos a mostrar).
+      <strong>Cookies de medición y publicidad.</strong> El sitio y las páginas públicas de la plataforma (inicio, tienda, productos,
+      registro y regalo) cargan Google Tag Manager. Con él pueden activarse herramientas de Google y, en la plataforma, de Meta, que
+      guardan cookies en tu navegador y reciben datos técnicos: la página que visitas, la fecha, tu dirección IP, el tipo de navegador
+      y de dónde llegaste. Cuando completas tu registro enviamos el aviso de que se completó, desde dónde (por ejemplo, la guía gratis)
+      y un identificador interno de tu cuenta, sin tu nombre ni tu correo.
+    </li>
+    <li>
+      <strong>Dónde no se carga.</strong> No se carga en la página del test de crianza, en el registro que viene del test, en la
+      entrada a tu cuenta, en los pagos, en tus pedidos ni al abrir tus cursos y ebooks desde su propio enlace de lectura. Si entras a esas páginas navegando desde una que sí lo carga, puede
+      seguir activo hasta que recargues o cierres la página. El test también está en la página de inicio, donde sí se carga; ahí la zona
+      del test queda excluida y no se envía lo que respondes.
+    </li>
+    <li>
+      <strong>Cómo evitarlas.</strong> Puedes bloquear o borrar estas cookies en la configuración de tu navegador, o usar un bloqueador
+      de rastreadores; el sitio y tus cursos siguen funcionando igual. También puedes ajustar los anuncios en tu cuenta de{' '}
+      <a href="https://myadcenter.google.com/" class="text-link" target="_blank" rel="noopener noreferrer">Google</a> y de{' '}
+      <a href="https://www.facebook.com/adpreferences" class="text-link" target="_blank" rel="noopener noreferrer">Meta</a>.
+    </li>
+    <li>
+      <strong>Almacenamiento local.</strong> El sitio recuerda en tu navegador si ya te suscribiste al boletín o cerraste la ventana de
+      bienvenida (así no te la volvemos a mostrar).
     </li>
     <li>
       La plataforma de cursos usa cookies técnicas imprescindibles para mantener tu sesión iniciada y proteger tu cuenta.
     </li>
-    <li>Si en el futuro agregamos herramientas de medición, actualizaremos esta política y te lo indicaremos.</li>
+    <li>Si agregamos otras herramientas o cambiamos los datos que reciben, actualizaremos esta política.</li>
   </ul>
 
   <h2>7. Cuánto tiempo los conservamos</h2>
   <p>
-    Mientras tengas una cuenta activa, y después el tiempo necesario para cumplir obligaciones legales o resolver reclamos. [Definir
-    plazos.] Puedes pedir que eliminemos tu cuenta cuando quieras. El correo del boletín se conserva hasta que te des de baja o nos
-    pidas borrarlo. [Definir plazo de borrado tras la baja.]
+    Mientras tengas una cuenta activa, y después el tiempo necesario para cumplir obligaciones legales o resolver reclamos. Puedes pedir que eliminemos tu cuenta cuando quieras. El correo del boletín se conserva hasta que te des de baja o nos
+    pidas borrarlo.
   </p>
 
   <h2>8. Tus derechos</h2>
   <p>
-    Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos o dejar de recibir comunicaciones. Escríbenos a [completar correo
-    de contacto] o por WhatsApp; respondemos en un plazo de [definir] días hábiles. La Constitución venezolana reconoce el derecho a
-    conocer y actualizar los datos que otros tengan sobre ti (habeas data). [Revisar normativa aplicable.]
+    Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos o dejar de recibir comunicaciones. Escríbenos por WhatsApp al{' '}
+    {site.contact.whatsappNumber} y te respondemos lo antes posible. La Constitución venezolana reconoce el derecho a
+    conocer y actualizar los datos que otros tengan sobre ti (habeas data).
   </p>
 
   <h2>9. Seguridad</h2>

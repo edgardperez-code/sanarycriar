@@ -23,8 +23,18 @@ const itemLevel = level === 'h1' ? 'h2' : 'h3';
       </Heading>
       <p class="lead mx-auto mt-4">{quizIntro} {quizInstructions}</p>
     </div>
-    <div class="mx-auto mt-10 max-w-3xl">
+    <div class="mx-auto mt-10 max-w-3xl" data-quiz-privado>
       {eager ? <ParentingQuiz client:load headingLevel={itemLevel} /> : <ParentingQuiz client:visible headingLevel={itemLevel} />}
     </div>
   </div>
 </section>
+
+<script>
+  // Privacy: what she answers stays here. React has already handled the event
+  // (its root is inside); the measuring tags listen on the document, above.
+  document.querySelectorAll('[data-quiz-privado]').forEach((quiz) => {
+    for (const type of ['click', 'auxclick', 'mousedown', 'pointerdown', 'touchstart']) {
+      quiz.addEventListener(type, (event) => event.stopPropagation(), { passive: true });
+    }
+  });
+</script>

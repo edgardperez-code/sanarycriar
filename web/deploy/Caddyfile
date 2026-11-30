@@ -8,6 +8,7 @@
 #   SITE_ORIGIN      origen público del sitio, p. ej. https://www.sanarycriarve.com
 #   PLATFORM_ORIGIN  origen de la plataforma de cursos (catálogo, miniaturas y portadas del blog, para la CSP)
 #   APEX_HOST        dominio raíz (p. ej. sanarycriarve.com) que redirige a SITE_ORIGIN; opcional
+#   CSP_MEDICION     orígenes de medición permitidos por la CSP (Tag Manager, Meta); vacío = ninguno
 #   SSR_PORT         puerto de Node en 127.0.0.1 (4321 por defecto; lo fija el Dockerfile)
 {
 	admin off
@@ -22,7 +23,7 @@
 		X-Frame-Options "DENY"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
-		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: {$PLATFORM_ORIGIN}; font-src 'self'; connect-src 'self' {$PLATFORM_ORIGIN}; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' {$CSP_MEDICION}; style-src 'self' 'unsafe-inline'; img-src 'self' data: {$PLATFORM_ORIGIN} {$CSP_MEDICION}; font-src 'self'; connect-src 'self' {$PLATFORM_ORIGIN} {$CSP_MEDICION}; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
 		-Server
 	}
 }

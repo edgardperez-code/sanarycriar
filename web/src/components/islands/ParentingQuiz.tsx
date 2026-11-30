@@ -76,6 +76,10 @@ export default function ParentingQuiz({ headingLevel = 'h3' }: Props) {
 
   if (finished) {
     const result = quizResult(answers);
+    const goToResult = (mode: 'signup' | 'login') => {
+      markGiftTaken();
+      window.location.assign(giftAuthHref('test', { result, mode }));
+    };
     return (
       <div className="card p-6 shadow-[0_24px_50px_-36px_rgba(25,9,51,0.5)] sm:p-9" aria-live="polite">
         <div className="h-2 overflow-hidden rounded-full bg-lavanda-100" aria-hidden="true">
@@ -103,15 +107,16 @@ export default function ParentingQuiz({ headingLevel = 'h3' }: Props) {
           </div>
         </div>
 
-        <a href={giftAuthHref('test', { result })} onClick={markGiftTaken} className="btn btn-primary mt-7 max-sm:w-full">
+        {/* Buttons, not links: the result stays out of the page, where the measuring tags could read it. */}
+        <button type="button" onClick={() => goToResult('signup')} className="btn btn-primary mt-7 max-sm:w-full">
           Crear mi cuenta y ver mi resultado
           <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
-        </a>
+        </button>
         <p className="mt-4 text-[0.9375rem] text-violeta-600">
           ¿Ya tienes cuenta?{' '}
-          <a href={giftAuthHref('test', { result, mode: 'login' })} onClick={markGiftTaken} className="text-link">
+          <button type="button" onClick={() => goToResult('login')} className="text-link">
             Entra aquí
-          </a>
+          </button>
         </p>
         <p className="note mt-3">Después te seguiré escribiendo con ideas para criar desde la calma; te das de baja cuando quieras.</p>
 

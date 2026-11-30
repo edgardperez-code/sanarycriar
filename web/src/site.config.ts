@@ -76,6 +76,9 @@ export const site = {
     courseUrl: (courseUuid: string) => `${platformUrl}/course/${encodeURIComponent(courseUuid.replace(/^course_/, ''))}`,
   },
 
+  /** Google Tag Manager container. Empty = not loaded (PUBLIC_GTM_ID at build time). */
+  gtmId: /^GTM-[A-Z0-9]+$/.test(optional(env.PUBLIC_GTM_ID)) ? optional(env.PUBLIC_GTM_ID) : '',
+
   /** Primary call to action. Changes with each launch date (brand manual, p.3). */
   freeClass: {
     url: optional(env.PUBLIC_FREE_CLASS_URL),
