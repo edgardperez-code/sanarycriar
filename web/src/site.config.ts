@@ -58,6 +58,7 @@ export const site = {
     whatsappNumber,
     whatsappDigits,
     whatsappUrl: whatsappLink(),
+    email: 'sanarycriarve@gmail.com',
     instagramHandle: '@sanarycriarve',
     instagramUrl: 'https://www.instagram.com/sanarycriarve/',
   },

@@ -19,7 +19,7 @@ const p = site.professional;
   <p>
     Sanar y Criar es la marca de {p.name}, {p.title.toLowerCase()}, con registro {p.license} ante la {p.licenseBody}, con sede
     en {p.city}, estado {p.region}, {p.country}. Contacto: WhatsApp {site.contact.whatsappNumber} · Instagram{' '}
-    {site.contact.instagramHandle} · correo [completar correo de contacto]. [Completar RIF o datos fiscales, si aplica.]
+    {site.contact.instagramHandle} · correo {site.contact.email}.
   </p>
 
   <h2>2. Naturaleza del contenido</h2>
@@ -36,7 +36,7 @@ const p = site.professional;
   <h2>3. Tu cuenta en la plataforma</h2>
   <ul>
     <li>Para comprar y ver los contenidos necesitas una cuenta personal con datos verdaderos.</li>
-    <li>Debes ser mayor de edad [revisar edad mínima] para crear una cuenta y comprar.</li>
+    <li>Debes ser mayor de edad para crear una cuenta y comprar.</li>
     <li>Tu cuenta es personal e intransferible. Cuida tu contraseña y no la compartas.</li>
     <li>Podemos suspender cuentas que se usen para compartir o revender el contenido, o que incumplan estos términos.</li>
   </ul>
@@ -44,15 +44,16 @@ const p = site.professional;
   <h2>4. Compras y pagos</h2>
   <ul>
     <li>
-      Los precios se muestran en dólares estadounidenses (USD) e incluyen [revisar impuestos aplicables]. Con Pago Móvil pagas el
-      equivalente en bolívares, a la tasa del día en que haces tu pedido.
+      Los precios se muestran en dólares estadounidenses (USD). Con Pago Móvil pagas el equivalente en bolívares, a la tasa del día
+      en que haces tu pedido.
     </li>
     <li>
-      Hoy los pagos se hacen con Pago Móvil: al confirmar tu pedido ves el monto en bolívares, los datos para pagar y el plazo para
-      hacerlo, y nos envías el comprobante por WhatsApp. Sanar y Criar no recibe ni guarda datos de tarjetas.
+      Los métodos disponibles se muestran en el carrito. Con Pago Móvil automático pagas en la página de Skylink Pay. Con los demás
+      métodos, al confirmar tu pedido ves el monto, los datos para pagar y el plazo para hacerlo, y nos envías el comprobante por
+      WhatsApp. Sanar y Criar no recibe ni guarda datos de tarjetas.
     </li>
     <li>
-      Con Pago Móvil, la compra se confirma cuando verificamos que recibimos tu pago. En ese momento el contenido se habilita en tu
+      La compra se confirma cuando Skylink Pay nos avisa o cuando verificamos que recibimos tu pago. En ese momento el contenido se habilita en tu
       cuenta y recibes un correo de confirmación. Si el plazo del pedido vence sin que recibamos el pago, el pedido se cierra sin
       costo; si ya habías pagado, escríbenos y lo revisamos.
     </li>
@@ -66,14 +67,14 @@ const p = site.professional;
     el contenido, total o parcialmente, sin autorización escrita. Los ebooks en PDF son para tu uso personal.
   </p>
   <p>
-    Duración del acceso: [definir, por ejemplo: “mientras la plataforma esté activa” o “durante X meses desde la compra”].
+    Duración del acceso: es para siempre; lo que compras no vence.
   </p>
 
   <h2>6. Consultas y talleres</h2>
   <p>
     Las consultas individuales y los talleres se coordinan por separado (WhatsApp o la herramienta de agenda indicada en el sitio).
     La tarifa, la duración, la forma de pago y las condiciones de cancelación o reprogramación se informan al agendar o cotizar.
-    [Completar política de cancelación de consultas.] Lo conversado en consulta está protegido por el secreto profesional.
+    Puedes cancelar o reagendar tus consultas, con el aviso que te informamos al agendar. Si no usas el monto que pagaste en 12 meses, puedes pedir su devolución. Lo conversado en consulta está protegido por el secreto profesional.
   </p>
 
   <h2>7. Propiedad intelectual</h2>
@@ -87,7 +88,7 @@ const p = site.professional;
   <p>
     Hacemos lo posible para que el sitio y la plataforma funcionen sin interrupciones, pero pueden presentarse fallas técnicas o
     mantenimientos. Si un problema técnico te impide acceder a algo que compraste, escríbenos y lo resolvemos. En la medida que
-    permita la ley, no somos responsables por daños indirectos derivados del uso del contenido. [Revisar con asesoría legal.]
+    permita la ley, no somos responsables por daños indirectos derivados del uso del contenido.
   </p>
 
   <h2>9. Cambios en estos términos</h2>
@@ -98,12 +99,11 @@ const p = site.professional;
 
   <h2>10. Ley aplicable</h2>
   <p>
-    Estos términos se rigen por las leyes de la República Bolivariana de Venezuela. [Revisar jurisdicción y normas de protección al
-    consumidor aplicables, incluidas las de los países desde donde compran tus clientes.]
+    Estos términos se rigen por las leyes de la República Bolivariana de Venezuela.
   </p>
 
   <h2>11. Contacto</h2>
   <p>
-    Para cualquier duda escríbenos por WhatsApp al {site.contact.whatsappNumber} o al correo [completar correo de contacto].
+    Para cualquier duda escríbenos por WhatsApp al {site.contact.whatsappNumber} o al correo {site.contact.email}.
   </p>
 </LegalLayout>

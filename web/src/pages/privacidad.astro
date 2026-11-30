@@ -17,8 +17,8 @@ const p = site.professional;
 
   <h2>1. Responsable</h2>
   <p>
-    {p.name}, {p.title.toLowerCase()} ({p.license}), {p.city}, {p.region}, {p.country}. Contacto para temas de privacidad: WhatsApp{' '}
-    {site.contact.whatsappNumber}.
+    {p.name}, {p.title.toLowerCase()} ({p.license}), {p.city}, {p.region}, {p.country}. Contacto para temas de privacidad:{' '}
+    {site.contact.email} o WhatsApp {site.contact.whatsappNumber}.
   </p>
 
   <h2>2. Qué datos tratamos</h2>
@@ -35,8 +35,8 @@ const p = site.professional;
     </li>
     <li>Fuera del boletín, el sitio no tiene cuentas ni te pide datos personales para navegar.</li>
     <li>
-      <strong>Medición:</strong> usamos Google Tag Manager para saber qué páginas se visitan y cuántas personas completan su registro.
-      Lo explicamos en la sección 6.
+      <strong>Medición:</strong> solo si la aceptas en el aviso de cookies, usamos Google Tag Manager para saber qué páginas se visitan
+      y cuántas personas completan su registro. Lo explicamos en la sección 6.
     </li>
     <li>
       <strong>Test de crianza:</strong> tus respuestas no se guardan ni se envían a ningún servidor. Para ver tu resultado creas tu
@@ -115,28 +115,40 @@ const p = site.professional;
   <p>
     Solo con los proveedores que necesitamos, que tienen sus propias políticas y obligaciones de confidencialidad: alojamiento de la
     plataforma y del sitio (Railway), envío de correos y del boletín (Resend), pago en línea (Skylink Pay o el método que elijas) y
-    medición del sitio y de nuestros anuncios (Google y, en las páginas públicas de la plataforma, Meta). A las herramientas de medición
-    no les enviamos tu nombre, tu correo ni tu contraseña. Algunos de estos proveedores están fuera de Venezuela.
+    medición del sitio y de nuestros anuncios (Google y, en las páginas públicas de la plataforma, Meta). Por las cookies de
+    medición no enviamos tu nombre, tu correo ni tu contraseña. Algunos de estos proveedores están fuera de Venezuela.
+  </p>
+
+  <h3>Si marcas la casilla al pedir la guía gratis</h3>
+  <p>
+    Cuando creas tu cuenta para recibir la guía gratis te preguntamos, en una casilla opcional que nunca viene marcada, si aceptas que
+    compartamos tus datos con Meta (Facebook e Instagram). Solo si la marcas y verificas tu correo, copiamos tu nombre, apellido,
+    correo, fecha de registro, de dónde llegaste y un identificador interno a una hoja de Google Sheets que usa nuestro equipo de
+    marketing, para enviarlos a Meta y medir y mejorar nuestros anuncios (por ejemplo, mostrarlos a personas parecidas). Nunca incluye
+    el test ni su resultado, ni datos de consultas o compras. Si no la marcas, recibes la guía igual. Puedes retirar tu permiso cuando
+    quieras escribiéndonos a {site.contact.email}: dejamos de usar tus datos para esto y los borramos de la hoja.
   </p>
 
   <h2>6. Cookies y almacenamiento local</h2>
   <ul>
     <li>
       <strong>Cookies de medición y publicidad.</strong> El sitio y las páginas públicas de la plataforma (inicio, tienda, productos,
-      registro y regalo) cargan Google Tag Manager. Con él pueden activarse herramientas de Google y, en la plataforma, de Meta, que
+      registro y regalo) te preguntan si aceptas las cookies de medición. Solo si aceptas, cargan Google Tag Manager. Con él pueden activarse herramientas de Google y, en la plataforma, de Meta, que
       guardan cookies en tu navegador y reciben datos técnicos: la página que visitas, la fecha, tu dirección IP, el tipo de navegador
-      y de dónde llegaste. Cuando completas tu registro enviamos el aviso de que se completó, desde dónde (por ejemplo, la guía gratis)
+      y de dónde llegaste. Si aceptaste, cuando completas tu registro enviamos el aviso de que se completó, desde dónde (por ejemplo, la guía gratis)
       y un identificador interno de tu cuenta, sin tu nombre ni tu correo.
     </li>
     <li>
-      <strong>Dónde no se carga.</strong> No se carga en la página del test de crianza, en el registro que viene del test, en la
+      <strong>Dónde no se carga.</strong> Aunque aceptes, no se carga en la página del test de crianza, en el registro que viene del test, en la
       entrada a tu cuenta, en los pagos, en tus pedidos ni al abrir tus cursos y ebooks desde su propio enlace de lectura. Si entras a esas páginas navegando desde una que sí lo carga, puede
       seguir activo hasta que recargues o cierres la página. El test también está en la página de inicio, donde sí se carga; ahí la zona
       del test queda excluida y no se envía lo que respondes.
     </li>
     <li>
-      <strong>Cómo evitarlas.</strong> Puedes bloquear o borrar estas cookies en la configuración de tu navegador, o usar un bloqueador
-      de rastreadores; el sitio y tus cursos siguen funcionando igual. También puedes ajustar los anuncios en tu cuenta de{' '}
+      <strong>Cómo cambiar tu elección.</strong> Guardamos tu respuesta 6 meses en una cookie propia, para el sitio y la plataforma.
+      Puedes cambiarla aquí:{' '}
+      <button type="button" class="text-link" data-cambiar-cookies>cambiar mi elección de cookies</button>. Si las rechazas, el sitio
+      y tus cursos funcionan igual. También puedes borrarlas en tu navegador o ajustar los anuncios en tu cuenta de{' '}
       <a href="https://myadcenter.google.com/" class="text-link" target="_blank" rel="noopener noreferrer">Google</a> y de{' '}
       <a href="https://www.facebook.com/adpreferences" class="text-link" target="_blank" rel="noopener noreferrer">Meta</a>.
     </li>
@@ -158,8 +170,8 @@ const p = site.professional;
 
   <h2>8. Tus derechos</h2>
   <p>
-    Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos o dejar de recibir comunicaciones. Escríbenos por WhatsApp al{' '}
-    {site.contact.whatsappNumber} y te respondemos lo antes posible. La Constitución venezolana reconoce el derecho a
+    Puedes pedirnos acceder a tus datos, corregirlos, eliminarlos o dejar de recibir comunicaciones. Escríbenos a{' '}
+    {site.contact.email} o por WhatsApp al {site.contact.whatsappNumber} y te respondemos lo antes posible. La Constitución venezolana reconoce el derecho a
     conocer y actualizar los datos que otros tengan sobre ti (habeas data).
   </p>
 

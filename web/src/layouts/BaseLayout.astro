@@ -67,17 +67,10 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 <html lang="es-VE">
   <head>
     <meta charset="utf-8" />
-    {/* Google Tag Manager. Not on the test page: its answers stay in the browser. */}
+    {/* Google Tag Manager, only once she accepts (medicion.js). Not on the test page: its answers stay in the browser. */}
     {
       site.gtmId && routePath(Astro.url.pathname) !== '/test-de-crianza' && (
-        <script is:inline define:vars={{ gtmId: site.gtmId }}>
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-          var gtmScript = document.createElement('script');
-          gtmScript.async = true;
-          gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
-          document.head.appendChild(gtmScript);
-        </script>
+        <script is:inline src="/medicion.js?v=1" data-gtm={site.gtmId} defer />
       )
     }
     <meta name="viewport" content="width=device-width, initial-scale=1" />
